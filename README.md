@@ -59,8 +59,8 @@ The console's built-in SMC hardware thermal shutdown remains completely untouche
 
 ## Installation
 
-1. Copy `ThermalManager.xex` to the root of your Xbox 360 internal hard drive.
-2. Open DashLaunch and add `ThermalManager.xex` to an empty plugin slot, or edit your `launch.ini` manually.
+1. Copy `thermal-manager.xex` to the root of your Xbox 360 internal hard drive.
+2. Open DashLaunch and add `thermal-manager.xex` to an empty plugin slot, or edit your `launch.ini` manually.
 3. Save your `launch.ini`.
 4. Reboot the console.
 
