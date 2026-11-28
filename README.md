@@ -1,14 +1,14 @@
 # xbox-360-thermal-manager
-Temperature-responsive fan control plugin for compatible softmodded xbox 360 TRINITY consoles V1-BETA
-# Xbox 360 Thermal Manager – V1 Beta (TRINITY)
+Temperature-responsive fan control plugin for compatible softmodded xbox 360 TRINITY consoles V1.1-BETA
+# Xbox 360 Thermal Manager – V1.1 Beta (Phat & Slim Consoles)
 
 A lightweight, near-silent custom fan-control plugin for the Xbox 360. It replaces the stock SMC automatic fan curve with a smooth, temperature-responsive thermal ramp designed to keep Trinity consoles noticeably cooler than stock without annoying fan hunting or sudden 100% spin-ups.
 
 ## Compatibility & Testing
 
-**Motherboard:** Trinity Slim.
+**Motherboards:** All Phat and Slim models.
 
-Corona and Phat boards have not yet been tested.
+Corona, Trinity, Falcon and Jasper boards have been tested.
 
 **Environments tested:** Tested and verified stable over several hours of idle and gameplay using PeerSlop and compatible Bad Avatar / Bad Update / XeUnshackle setups that support DashLaunch `launch.ini` plugins.
 
@@ -23,13 +23,13 @@ The plugin polls the SMC every 5 seconds and controls the fan based on whichever
 - GPU: 60°C
 - eDRAM: 58°C
 
-**Idle baseline – 25%**
+**Idle baseline – 25% slims & 40% Phat consoles**
 
 A near-silent baseline fan speed designed to maintain airflow without unnecessarily increasing fan noise.
 
-**Normal load – 25% to 55%**
+**Normal load – 25% to 55% slims & 40% to 70%**
 
-As the console temperature rises towards its target, fan speed gradually increases from 25% to 55%. The adjustment is smooth and progressive, keeping temperatures under control without noticeable changes in fan noise or sudden increases in speed.
+As the console temperature rises towards its target, fan speed gradually increases from 25% to 55% or 40% to 70% depending on model. The adjustment is smooth and progressive, keeping temperatures under control without noticeable changes in fan noise or sudden increases in speed.
 **Thermal failsafe – 55% to 100%**
 
 A steeper cooling ramp above the target temperatures, increasing fan speed rapidly when additional cooling is required.
@@ -68,9 +68,9 @@ The plugin will load automatically through DashLaunch when the console starts.
 
 ## Feedback & Version 2 Roadmap
 
-This is a V1 beta test release to gather real-world feedback from the Xbox 360 community, initially focusing on Trinity consoles.
+This is a V1.1 beta test release to gather real-world feedback from the Xbox 360 community.
 
-The plugin has been tested successfully on two Trinity consoles, but wider community testing will help establish compatibility and performance across different setups.
+The plugin has been tested successfully on two Trinity, Corona, Falcon and Jasper consoles, but wider community testing will help establish compatibility and performance across different setups.
 
 If you test it, please share:
 
