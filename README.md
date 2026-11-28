@@ -86,10 +86,9 @@ Both successful results and problems are useful. The more feedback we can gather
 
 Version 2 will introduce an INI configuration file, allowing users to set their own custom temperature targets while retaining the same proportional fan-control system.
 
-Broader motherboard support is also planned.
 
 ---
 
-**Xbox 360 Thermal Manager – V1 Beta (TRINITY)**
+**Xbox 360 Thermal Manager – V1.1 Beta**
 
 Community testing and feedback appreciated.
