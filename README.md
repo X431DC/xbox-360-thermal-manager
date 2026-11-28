@@ -1,8 +1,8 @@
 # xbox-360-thermal-manager
-Temperature-responsive fan control plugin for compatible softmodded xbox 360 TRINITY consoles V1.1-BETA
+Temperature-responsive fan control plugin for compatible softmodded xbox 360 consoles V1.1-BETA
 # Xbox 360 Thermal Manager – V1.1 Beta (Phat & Slim Consoles)
 
-A lightweight, near-silent custom fan-control plugin for the Xbox 360. It replaces the stock SMC automatic fan curve with a smooth, temperature-responsive thermal ramp designed to keep Trinity consoles noticeably cooler than stock without annoying fan hunting or sudden 100% spin-ups.
+A lightweight, near-silent custom fan-control plugin for the Xbox 360. It replaces the stock SMC automatic fan curve with a smooth, temperature-responsive thermal ramp designed to keep consoles noticeably cooler than stock without annoying fan hunting or sudden 100% spin-ups.
 
 ## Compatibility & Testing
 
