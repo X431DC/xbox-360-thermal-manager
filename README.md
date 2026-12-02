@@ -1,3 +1,41 @@
+# Xbox 360 Thermal Manager
+
+## Latest Release: Version 2 – Plugin + Companion GUI
+
+I've been working on a proper update to Thermal Manager, and it's finally ready to share. Version 2 pairs an updated version of the background plugin with a brand-new standalone **Thermal Manager GUI** app so you don't have to guess what your console is doing or mess about with config files manually.
+
+### What's new in v2
+
+- **Standalone GUI app:** A clean 720p interface that shows your motherboard revision, whether the plugin is active, live CPU/GPU/eDRAM temperatures, and your current fan duty percentage.
+- **Custom target temperatures (45°C–70°C):** You can now dial in your own targets for CPU, GPU, and eDRAM right from the controller (hold D-pad Left/Right to scroll quickly). Sliders stay green up to 60°C and turn amber above 60°C as a quick visual heads-up that you're into the warmer end.
+- **Instant apply:** Hitting **A** saves your settings to `Hdd1:\thermalmanager.cfg` and pushes them straight to the running plugin in real time—no reboot required.
+- **Updated plugin:** Now communicates directly with the GUI for live fan duty readouts and instant target updates, while keeping the smooth automatic fan ramping from v1.
+
+### How it works
+
+The plugin still does all the heavy lifting in the background. On boot, it checks for `Hdd1:\thermalmanager.cfg` and uses your saved targets. If there's no config file, it simply runs on its built-in defaults. Fan control stays completely automatic based on whichever sensor needs the most cooling, and if anything ever goes wrong, it hands control straight back to the SMC so your console stays safe.
+
+### Installation
+
+1. **Plugin:** Copy `thermal manager.xex` to your hard drive and set it as a plugin in DashLaunch, then reboot.
+2. **GUI:** Unzip the `ThermalManagerGUI` folder (keeping all four files together inside it) and drop it wherever you keep your homebrew—`Hdd1:\Apps\`, a USB stick, etc. Launch `default.xex` whenever you want to check temps or tweak your targets.
+
+### Controls (GUI)
+
+- **D-Pad Up / Down:** Select CPU, GPU, or eDRAM
+- **D-Pad Left / Right (tap or hold):** Adjust target temperature
+- **A:** Save & apply immediately
+- **X:** Reset to defaults
+- **B:** Exit back to dashboard
+
+---
+
+
+
+
+## Previous Release: Version 1.1 Beta
+
+
 # xbox-360-thermal-manager
 Temperature-responsive fan control plugin for compatible softmodded xbox 360 consoles V1.1-BETA
 # Xbox 360 Thermal Manager – V1.1 Beta (Phat & Slim Consoles)
