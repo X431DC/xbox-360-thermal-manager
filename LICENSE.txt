@@ -1,0 +1,48 @@
+
+XBOX 360 THERMAL MANAGER
+FREEWARE LICENCE
+
+Copyright (c) 2026 X431DC. All rights reserved.
+
+1. FREEWARE
+
+Xbox 360 Thermal Manager is provided free of charge for personal and non-commercial use.
+
+No payment, purchase or subscription is required to use this software.
+
+2. COPYRIGHT
+
+All rights to the Xbox 360 Thermal Manager software remain with its developer, X431DC.
+
+This software is not released into the public domain. Free distribution does not transfer ownership or copyright.
+
+3. REDISTRIBUTION
+
+You may freely redistribute the compiled executable, provided that:
+
+- The software is distributed free of charge.
+- The software is not sold or included in any paid package.
+- The original software is not modified or misrepresented.
+- This copyright notice and licence conditions remain with the software.
+- Appropriate credit is given to the original developer, X431DC.
+- Where possible, a link to the original GitHub repository is included.
+
+4. MODIFICATION AND SOURCE CODE
+
+This licence applies to the compiled executable only.
+
+No source code is included or granted under this licence. No permission to redistribute modified versions is granted.
+
+5. DISCLAIMER
+
+This software is provided "AS IS", without warranty of any kind. The developer accepts no responsibility for damage or loss arising from its use.
+
+6. ATTRIBUTION
+
+Any redistribution must acknowledge:
+
+Xbox 360 Thermal Manager
+Developed by X431DC
+https://github.com/X431DC/xbox-360-thermal-manager
+
+END OF LICENCE
